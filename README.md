@@ -25,7 +25,7 @@
 * **Diseño UI/UX en Figma:** [Ver Diseño en Figma - Educommerce](https://www.figma.com/design/a76Cb9NsdeKE6F6ZXoKn44/Educommerce?node-id=0-1&t=SSuDEN3VJvIrGbhR-1)
 * **Prototipo Interactivo en Figma:** [Ejecutar Prototipo Funcional](https://www.figma.com/proto/a76Cb9NsdeKE6F6ZXoKn44/Educommerce?node-id=4-935&p=f&t=rkH8JJOTD1G7isrx-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4%3A935)
 * **Video de Sustentación (TRL 5):** [Ver Video en SharePoint UNAD](https://unadvirtualedu-my.sharepoint.com/:v:/g/personal/mcrealesf_unadvirtual_edu_co/IQCZeuFiMYQpQ69wvBXna060Aah_QVBvnGVyzeFfhoulp-E?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=HNVkui)
-* **Artículo Científico (IEEE):** [Plantilla Articulo IEEE Proyecto de Grado.doc]([PEGA_AQUI_LA_URL_COPIADA_DESDE_EL_NAVEGADOR](https://github.com/DavidPinzon2/E-commerce_academico_para_estudiantes/blob/main/docs/Plantilla%20Articulo%20IEEE%20%20Proyecto%20de%20Grado.doc)
+* **Artículo Científico (IEEE):** [Plantilla Articulo IEEE Proyecto de Grado.doc](https://github.com/DavidPinzon2/E-commerce_academico_para_estudiantes/blob/main/docs/Plantilla%20Articulo%20IEEE%20%20Proyecto%20de%20Grado.doc)
 
 ---
 
