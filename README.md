@@ -25,6 +25,7 @@
 * **Diseño UI/UX en Figma:** [Ver Diseño en Figma - Educommerce](https://www.figma.com/design/a76Cb9NsdeKE6F6ZXoKn44/Educommerce?node-id=0-1&t=SSuDEN3VJvIrGbhR-1)
 * **Prototipo Interactivo en Figma:** [Ejecutar Prototipo Funcional](https://www.figma.com/proto/a76Cb9NsdeKE6F6ZXoKn44/Educommerce?node-id=4-935&p=f&t=rkH8JJOTD1G7isrx-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4%3A935)
 * **Video de Sustentación (TRL 5):** [Ver Video en SharePoint UNAD](https://unadvirtualedu-my.sharepoint.com/:v:/g/personal/mcrealesf_unadvirtual_edu_co/IQCZeuFiMYQpQ69wvBXna060Aah_QVBvnGVyzeFfhoulp-E?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=HNVkui)
+* **Artículo Científico (IEEE):** `docs/Plantilla Articulo IEEE Proyecto de Grado.doc`
 
 ---
 
@@ -42,7 +43,7 @@ El desarrollo del prototipo se estructuró bajo el marco **Scrum** en tres Sprin
 ```text
 ├── database/            # Scripts DDL/DML, modelos relacionales (3FN) y migraciones de BD
 ├── src/                 # Código fuente del backend y lógica de negocio (TRL 5)
-├── docs/                # Metodología Scrum, Product Backlog, diagramas UML y artículo IEEE
+├── docs/                # Metodología Scrum, Product Backlog, UML y Plantilla Articulo IEEE Proyecto de Grado
 ├── .gitignore           # Exclusiones de Git para entorno de Python
 ├── LICENSE              # Licencia MIT
 └── README.md            # Documentación general del proyecto
